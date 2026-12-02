@@ -112,3 +112,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-01 · guia · mensagem automática whatsapp business · https://domous.com.br/blog/mensagem-automatica-whatsapp-business/
 - 2026-12-01 · noticia · balanço black friday 2026 · https://domous.com.br/news/black-friday-2026-quatro-dias-11-7-bilhoes-abaixo-da-projecao/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2026-12-02 · guia · como anunciar no google shopping · https://domous.com.br/blog/como-anunciar-no-google-shopping/
+- 2026-12-02 · noticia · pib terceiro trimestre 2026 · https://domous.com.br/news/pib-terceiro-trimestre-2026-queda-0-4-comercio-consumo/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
