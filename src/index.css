@@ -341,8 +341,8 @@ body { background: transparent; }
 /* Títulos: mais justos, tinta escura no claro e branco-pro-cinza no escuro. */
 h1, h2 { letter-spacing: -0.025em; text-wrap: balance; }
 h3 { letter-spacing: -0.015em; }
-main h1, main h2 { background-image: linear-gradient(180deg, hsl(240 12% 8%) 40%, hsl(240 8% 30%)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-main .section-dark h1, main .section-dark h2 { background-image: linear-gradient(180deg, #fff 40%, hsl(240 8% 72%)); }
+main h1, main h2 { background-image: linear-gradient(180deg, hsl(270 30% 10%) 35%, hsl(280 70% 40%)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+main .section-dark h1, main .section-dark h2 { background-image: linear-gradient(180deg, #fff 35%, hsl(285 90% 82%)); }
 main h1 .text-primary, main h2 .text-primary { -webkit-text-fill-color: hsl(var(--primary)); }
 
 /* Vidro claro: branco fosco, borda fina, sombra macia. */
@@ -403,9 +403,9 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: non
 .fx-menu-link:hover { background: hsl(0 0% 100% / .08); color: #fff; }
 
 /* Etiqueta acima dos títulos: pílula discreta. */
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; width: fit-content; padding: 5px 12px; border-radius: 999px; letter-spacing: .08em; background: hsl(0 0% 100% / .7); border: 1px solid hsl(240 10% 10% / .08); color: hsl(240 8% 25%) !important; box-shadow: 0 1px 2px hsl(240 10% 10% / .05); }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; width: fit-content; padding: 5px 12px; border-radius: 999px; letter-spacing: .08em; background: hsl(0 0% 100% / .7); border: 1px solid hsl(240 10% 10% / .08); color: hsl(280 70% 38%) !important; box-shadow: 0 1px 2px hsl(240 10% 10% / .05); }
 .eyebrow::before { content: ''; width: 6px; height: 6px; border-radius: 999px; background: hsl(var(--primary)); }
-.section-dark .eyebrow { background: hsl(0 0% 100% / .06); border-color: hsl(0 0% 100% / .12); color: hsl(240 5% 85%) !important; box-shadow: none; }
+.section-dark .eyebrow { background: hsl(0 0% 100% / .06); border-color: hsl(0 0% 100% / .12); color: hsl(285 90% 85%) !important; box-shadow: none; }
 .section-dark .eyebrow::before { background: hsl(285 95% 70%); box-shadow: 0 0 8px hsl(285 95% 70%); }
 
 /* Acordeões */
@@ -419,7 +419,7 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { outline: non
 }
 
 /* Time (09/11/2026): fotos originais, sem tratamento de fundo. */
-.time-quadro { background: hsl(240 6% 12%); box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 12px 32px -18px rgba(0,0,0,0.35); }
+.time-quadro { background: hsl(276 45% 14%); box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 12px 32px -18px rgba(0,0,0,0.35); }
 .time-img { transition: transform .7s cubic-bezier(.2,.7,.2,1); }
 .time-cartao:hover .time-img, .time-cartao:focus-visible .time-img { transform: scale(1.04); }
 .time-cartao:focus-visible .time-quadro { outline: 2px solid hsl(var(--primary)); outline-offset: 3px; }

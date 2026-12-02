@@ -8,6 +8,11 @@ export const site = {
   descricao:
     'Agência de tráfego pago em João Pessoa. Meta Ads, Google Ads, loja virtual, CRM com IA no WhatsApp e consultoria comercial pra empresas que querem vender mais com previsibilidade.',
   cidade: 'João Pessoa',
+  // Endereço e horário iguais aos do Perfil da Empresa no Google (nome, endereço e telefone batendo em todo lugar).
+  endereco: 'Av. Cabo Branco, 1780, Lj 12',
+  bairro: 'Cabo Branco',
+  cep: '58045-010',
+  horario: 'Segunda a sexta, das 8h às 18h, e sábado, das 8h às 13h, com reunião marcada antes',
   uf: 'PB',
   telefone: '+55 83 98119-5186',
   telefoneE164: '+5583981195186',

@@ -7,12 +7,12 @@ export const segmentos: Pagina[] = [
   {
     slug: 'construtoras-e-incorporadoras',
     nome: 'Construtoras e incorporadoras',
-    titulo: 'Marketing para construtoras e incorporadoras em João Pessoa | Domous',
+    titulo: 'Marketing para construtoras e incorporadoras | Domous',
     h1: 'Marketing e vendas para construtoras e incorporadoras',
     descricao:
       'Tráfego pago, atendimento do lead e medição até a venda pra lançamento e estoque: custo por venda, lead que vira visita e corretor que responde rápido.',
     resposta:
-      'A Domous trabalha com construtoras e incorporadoras acompanhando o lead do anúncio até a assinatura: campanha por empreendimento e por perfil de comprador, lead entregue rápido pro corretor certo e medição de quantos contatos viraram visita, proposta e venda. A pergunta que guia o trabalho é quanto custa cada venda.',
+      'A Domous trabalha com construtoras e incorporadoras acompanhando o lead do anúncio até a assinatura: campanha por empreendimento e por perfil de comprador, lead entregue rápido pro corretor certo e medição de quantos contatos viraram visita, proposta e venda. A pergunta que guia o trabalho é quanto custa cada venda. Numa operação imobiliária atendida pela Domous, foram 6 imóveis vendidos em um mês com R$ 2.900 de verba. A Domous é de João Pessoa e atende construtoras da Paraíba, do Nordeste e de outros estados.',
     waTexto: 'Oi! Sou de uma construtora e quero entender como a Domous mede o que o marketing vende.',
     secoes: [
       {
@@ -73,7 +73,7 @@ export const segmentos: Pagina[] = [
     descricao:
       'Campanha separada pra consumidor final e pra profissional e empresa, vendedor no WhatsApp com processo e medição de quanto o digital vende de verdade.',
     resposta:
-      'A Domous trabalha com distribuidores, atacadistas e varejo grande de material elétrico, hidráulico e de construção separando o que quase todo mundo mistura: o consumidor final que reforma a casa e o profissional ou a empresa que compra todo mês. Cada público ganha campanha, oferta e atendimento próprios no WhatsApp, e a medição mostra quanto do faturamento veio do digital.',
+      'A Domous trabalha com distribuidores, atacadistas e varejo grande de material elétrico, hidráulico e de construção separando o que quase todo mundo mistura: o consumidor final que reforma a casa e o profissional ou a empresa que compra todo mês. Cada público ganha campanha, oferta e atendimento próprios no WhatsApp, e a medição mostra quanto do faturamento veio do digital. A Domous é de João Pessoa e atende distribuidores da Paraíba, do Nordeste e de outros estados.',
     waTexto: 'Oi! Sou de um distribuidor e quero entender quanto o digital pode vender pra gente.',
     secoes: [
       {
@@ -125,7 +125,7 @@ export const segmentos: Pagina[] = [
   {
     slug: 'lojas-de-moveis',
     nome: 'Lojas de móveis',
-    titulo: 'Marketing e tráfego pago para lojas de móveis | Domous, João Pessoa',
+    titulo: 'Marketing e tráfego pago para lojas de móveis | Domous',
     h1: 'Marketing e tráfego pago para lojas de móveis',
     descricao:
       'Como a Domous faz anúncio pra loja de móveis: criativo por ambiente, região de alta renda, WhatsApp com roteiro de venda e medição até o pedido fechado.',
@@ -166,7 +166,7 @@ export const segmentos: Pagina[] = [
   {
     slug: 'clinicas-de-estetica',
     nome: 'Clínicas de estética',
-    titulo: 'Tráfego pago para clínicas de estética e consultórios em João Pessoa | Domous',
+    titulo: 'Tráfego pago para clínicas de estética e consultórios | Domous',
     h1: 'Tráfego pago para clínicas de estética e consultórios',
     descricao:
       'Anúncios pra clínicas de estética, dermatologia e odontologia dentro das regras de publicidade dos conselhos, com agenda pelo WhatsApp e controle de comparecimento.',
@@ -207,7 +207,7 @@ export const segmentos: Pagina[] = [
   {
     slug: 'corretores-de-imoveis',
     nome: 'Corretores e imobiliárias',
-    titulo: 'Anúncios para corretores de imóveis e imobiliárias em João Pessoa | Domous',
+    titulo: 'Anúncios para corretores de imóveis e imobiliárias | Domous',
     h1: 'Anúncios para corretores de imóveis e imobiliárias',
     descricao:
       'Tráfego pago pra corretor e imobiliária: lead qualificado por região e renda, book do empreendimento e atendimento no WhatsApp. Domous, João Pessoa.',
@@ -248,7 +248,7 @@ export const segmentos: Pagina[] = [
   {
     slug: 'material-de-construcao',
     nome: 'Material de construção',
-    titulo: 'Marketing para lojas de material de construção | Domous, João Pessoa',
+    titulo: 'Marketing para lojas de material de construção | Domous',
     h1: 'Marketing e tráfego pago para lojas de material de construção',
     descricao:
       'Anúncio local, Google Maps e orçamento pelo WhatsApp pra lojas de material de construção, falando com quem está em obra e com o profissional que compra todo mês.',
@@ -281,7 +281,7 @@ export const segmentos: Pagina[] = [
   {
     slug: 'varejo-e-ecommerce',
     nome: 'Varejo e e-commerce',
-    titulo: 'Tráfego pago para varejo e e-commerce em João Pessoa | Domous',
+    titulo: 'Tráfego pago para varejo e e-commerce | Domous',
     h1: 'Tráfego pago para varejo e e-commerce',
     descricao:
       'Google Shopping, Performance Max, catálogo no Meta e conversão do site pra lojas que vendem online ou querem começar a vender. Domous, João Pessoa.',

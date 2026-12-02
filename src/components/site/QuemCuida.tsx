@@ -45,7 +45,7 @@ const QuemCuida = () => (
                 <div className="time-quadro relative aspect-[4/5] overflow-hidden rounded-2xl md:rounded-3xl">
                   <img src={p.foto} alt={`${p.nome}, ${p.cargo} da Domous`} width={720} height={900} loading="lazy" decoding="async"
                     className="time-img absolute inset-0 h-full w-full object-cover object-top" />
-                  <div className="hidden md:block absolute inset-x-0 bottom-0 p-4 pt-16 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+                  <div className="hidden md:block absolute inset-x-0 bottom-0 p-4 pt-16 bg-gradient-to-t from-[hsl(276_60%_12%/0.82)] via-[hsl(280_60%_20%/0.25)] to-transparent">
                     <p className="text-white font-semibold text-base leading-tight">{p.nome}</p>
                     <p className="text-white/70 text-xs leading-snug mt-0.5">{p.cargo}</p>
                   </div>

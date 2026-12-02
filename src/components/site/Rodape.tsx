@@ -14,8 +14,11 @@ const Rodape = () => (
             Agência de tráfego pago e growth em João Pessoa, PB. Anúncio, página, atendimento no WhatsApp e medição até a venda.
           </p>
           <ul className="space-y-2 text-sm">
-            <li className="flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-primary" aria-hidden /> João Pessoa, Paraíba
+            <li className="flex items-start gap-2">
+              <MapPin className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden />
+              <a href={site.perfilGoogle} target="_blank" rel="noopener noreferrer" className="hover:text-primary">
+                {site.endereco}, {site.bairro}, João Pessoa, PB, {site.cep}
+              </a>
             </li>
             <li className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-primary" aria-hidden />
@@ -63,6 +66,7 @@ const Rodape = () => (
           <ul className="space-y-2 text-sm">
             <li><a href="/raio-x-domous/" className="text-dark-muted hover:text-white">Raio-X Domous</a></li>
             <li><a href="/cases/" className="text-dark-muted hover:text-white">Resultados</a></li>
+            <li><a href="/agencia-de-trafego-pago-em-joao-pessoa/" className="text-dark-muted hover:text-white">Agência de tráfego pago em João Pessoa</a></li>
             <li><a href="/quanto-custa/" className="text-dark-muted hover:text-white">Quanto custa</a></li>
             <li><a href="/sobre/" className="text-dark-muted hover:text-white">Sobre a Domous</a></li>
             <li><a href="/blog/" className="text-dark-muted hover:text-white">Blog</a></li>

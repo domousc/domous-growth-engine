@@ -4,7 +4,7 @@
 import { site } from "@/data/site";
 import { categorias, servicos, type Pagina } from "@/data/servicos";
 import { segmentos } from "@/data/segmentos";
-import { autor, guia, home, indices, quantoCusta, raioX, resultadosPagina, sobre } from "@/data/paginas";
+import { autor, guia, home, indices, joaoPessoa, quantoCusta, raioX, resultadosPagina, sobre } from "@/data/paginas";
 import { posts } from "@/content/posts";
 import { caminhoPost, ehNoticia } from "@/content/tipos";
 
@@ -37,10 +37,16 @@ const organizacao = {
   taxID: site.cnpj,
   address: {
     "@type": "PostalAddress",
+    streetAddress: `${site.endereco}, ${site.bairro}`,
     addressLocality: "João Pessoa",
     addressRegion: "PB",
+    postalCode: site.cep,
     addressCountry: "BR",
   },
+  openingHoursSpecification: [
+    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "18:00" },
+    { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "08:00", closes: "13:00" },
+  ],
   areaServed: site.areaAtendida.map((nome) =>
     nome === "Brasil" ? { "@type": "Country", name: nome } : nome === "Paraíba" ? { "@type": "State", name: nome } : { "@type": "City", name: nome },
   ),
@@ -170,6 +176,27 @@ export const rotas: Rota[] = [
       ],
     };
   }),
+  {
+    path: "/agencia-de-trafego-pago-em-joao-pessoa/",
+    titulo: joaoPessoa.titulo,
+    descricao: joaoPessoa.descricao,
+    jsonLd: [
+      organizacao,
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${url("/agencia-de-trafego-pago-em-joao-pessoa/")}#servico`,
+        name: "Agência de tráfego pago em João Pessoa",
+        serviceType: "Gestão de tráfego pago",
+        description: joaoPessoa.resposta,
+        url: url("/agencia-de-trafego-pago-em-joao-pessoa/"),
+        provider: { "@id": ORG_ID },
+        areaServed: ["João Pessoa", "Cabedelo", "Bayeux", "Santa Rita", "Campina Grande"].map((name) => ({ "@type": "City", name })),
+      },
+      trilhaLd([["Início", "/"], ["Agência de tráfego pago em João Pessoa", "/agencia-de-trafego-pago-em-joao-pessoa/"]]),
+      faqLd(joaoPessoa.faq),
+    ],
+  },
   {
     path: "/quanto-custa/",
     titulo: quantoCusta.titulo,

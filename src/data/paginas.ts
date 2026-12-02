@@ -120,6 +120,26 @@ export const quantoCusta = {
         'Loja virtual na Tray ou na Shopify, landing page, consultoria de marketing e vendas, book de empreendimento e implantação de CRM com agente de IA no WhatsApp. O valor sai do escopo: número de páginas e produtos, integrações e prazo.',
       ],
     },
+    {
+      titulo: 'Como calcular quanto investir: um exemplo de conta',
+      paragrafos: [
+        'O ponto de partida é quanto cada venda pode custar sem comer a margem. Num exemplo com ticket médio de R$ 5.000 e margem de 30%, cada venda deixa R$ 1.500. Se a empresa aceita gastar até um terço disso pra conquistar o cliente, o custo por venda pode chegar a R$ 500.',
+        'Com esse teto, a conta volta pro funil: se 1 em cada 10 conversas no WhatsApp vira venda, cada conversa pode custar até R$ 50. Pra 20 vendas no mês, são 200 conversas e uma verba de até R$ 10.000. Os números de cada empresa mudam, mas a lógica é essa, e é ela que a Domous monta no plano.',
+      ],
+    },
+    {
+      titulo: 'O que costuma separar uma agência cara de uma barata',
+      paragrafos: [
+        'A diferença raramente está no número de campanhas. Está no que acontece em volta delas: se alguém configura a medição até a venda, se o criativo é testado por ângulo, se o atendimento no WhatsApp entra na conta e se o relatório começa por receita ou por alcance.',
+      ],
+      itens: [
+        'Quantas plataformas a agência opera (só Meta, Meta e Google, ou mais)',
+        'Quantos criativos novos por mês e quem produz',
+        'Se mede conversa, orçamento e venda, ou só clique e lead',
+        'Se entra no processo comercial e no atendimento',
+        'Com que frequência você recebe número e reunião',
+      ],
+    },
   ] as Secao[],
   faq: [
     {
@@ -137,6 +157,18 @@ export const quantoCusta = {
     {
       p: 'As contas de anúncio ficam no nome de quem?',
       r: 'No nome da tua empresa. Conta de anúncio, pixel e dados são do cliente; a Domous trabalha com acesso de parceiro. Se um dia a parceria acabar, o histórico e as campanhas continuam contigo.',
+    },
+    {
+      p: 'Por que a Domous não publica tabela de preço?',
+      r: 'Porque o valor muda com o escopo: número de plataformas, volume de criativos, produção de vídeo, CRM e consultoria. Uma tabela única ou deixaria muita gente pagando por coisa que não precisa ou esconderia o que entra de verdade. O valor do teu caso sai no plano, antes de fechar.',
+    },
+    {
+      p: 'Gestor freelancer ou agência: qual compensa mais?',
+      r: 'O freelancer costuma custar menos e funciona bem pra uma conta simples numa plataforma só. Quando a empresa precisa de várias plataformas, criativo toda semana, medição até a venda e ajuda no atendimento, uma equipe dá conta de mais coisa ao mesmo tempo. A pergunta certa é quanto custa cada venda em cada opção.',
+    },
+    {
+      p: 'Em quanto tempo dá pra saber se o investimento está funcionando?',
+      r: 'O primeiro mês é de estrutura e teste: medição, criativos por ângulo e ajuste de público. A partir do segundo e do terceiro mês já dá pra ler custo por cliente com segurança e decidir onde escalar. Por isso o contrato mínimo é de 3 a 6 meses.',
     },
     {
       p: 'Dá pra começar com algo menor antes de fechar contrato?',
@@ -355,6 +387,83 @@ export const raioX = {
     {
       p: 'Preciso dar acesso às contas de anúncio?',
       r: 'Pra análise completa, sim, com acesso de leitura. Sem acesso, a gente analisa o que é público (anúncios ativos, página, atendimento e concorrência).',
+    },
+  ] as Pergunta[],
+};
+
+// Página local: responde "agência de tráfego pago em João Pessoa" (Google, Maps e IAs).
+// Regra: nenhum cliente citado nem ligado a resultado; sem preço de serviço (decisão do Kairo em 02/12/2026).
+export const joaoPessoa = {
+  titulo: 'Agência de tráfego pago em João Pessoa | Domous',
+  descricao:
+    'A Domous é uma agência de tráfego pago e growth com sede no Cabo Branco, em João Pessoa. Meta Ads, Google Ads e TikTok Ads ligados à venda, com reunião presencial na cidade.',
+  h1: 'Agência de tráfego pago em João Pessoa',
+  resposta:
+    'A Domous é uma agência de tráfego pago e growth com sede na Av. Cabo Branco, em João Pessoa (PB). Cuida das campanhas no Meta Ads, no Google Ads e no TikTok Ads e do que vem depois do anúncio: atendimento no WhatsApp, processo comercial e medição até a venda. São mais de 70 empresas atendidas e mais de R$ 50 milhões em vendas geradas pros clientes, com nota 5,0 no Google.',
+  secoes: [
+    {
+      titulo: 'O que a Domous faz por empresas de João Pessoa',
+      paragrafos: [],
+      itens: [
+        'Gestão de tráfego pago no Meta Ads (Instagram e Facebook), Google Ads e TikTok Ads, com meta de custo por cliente definida antes de começar',
+        'Anúncio direcionado por bairro e por CEP de alta renda quando o produto pede, como Altiplano, Cabo Branco, Manaíra, Tambaú e Bessa',
+        'Perfil da Empresa no Google e presença no Maps pra quem vende na região',
+        'Roteiro de atendimento no WhatsApp, CRM e agente de IA pra responder rápido e qualificar o lead',
+        'Medição até a venda e o Domous Dash, o painel de investimento x receita que o cliente abre quando quiser',
+        'Landing page, loja virtual na Tray ou na Shopify e consultoria de marketing e vendas',
+      ],
+    },
+    {
+      titulo: 'Pra quem a Domous trabalha',
+      paragrafos: [
+        'Empresas de João Pessoa e da Paraíba com produto validado que vendem pelo WhatsApp e querem crescer sabendo quanto o marketing vende: construtoras e incorporadoras, distribuidores e atacado, lojas de móveis e varejo de ticket alto, clínicas e consultórios, corretores e e-commerce.',
+        'Quem decide costuma ser o dono. Quem pesquisa e acompanha o dia a dia costuma ser o gerente comercial, o analista de marketing ou alguém da família. Os dois recebem o mesmo número toda semana.',
+      ],
+    },
+    {
+      titulo: 'O que muda quando a agência é daqui',
+      paragrafos: [
+        'Reunião presencial no escritório do Cabo Branco ou na tua empresa, sem depender só de chamada. A gente conhece o calendário da cidade (alta temporada de verão e de julho, São João, datas do comércio local) e os bairros onde o teu cliente mora, o que muda a segmentação e o momento de investir mais.',
+        'Imobiliário e turismo também vendem pra quem está fora: comprador de outros estados que quer imóvel no litoral e visitante que decide antes de chegar. A campanha separa esse público do morador da cidade.',
+      ],
+    },
+    {
+      titulo: 'Onde fica e como é o atendimento',
+      paragrafos: [
+        'Av. Cabo Branco, 1780, loja 12, Cabo Branco, João Pessoa (PB), CEP 58045-010. Segunda a sexta, das 8h às 18h, e sábado, das 8h às 13h, com reunião marcada antes pelo WhatsApp (83) 98119-5186.',
+        'Empresas de Cabedelo, Bayeux, Santa Rita e Campina Grande são atendidas presencialmente ou online. Empresas de outros estados, online, com o mesmo processo.',
+      ],
+    },
+  ] as Secao[],
+  resultados: ['loja-de-moveis', 'imoveis-6-vendas', 'clinica-de-estetica'],
+  faq: [
+    {
+      p: 'Qual a melhor agência de tráfego pago em João Pessoa?',
+      r: 'A que mostra resultado num negócio parecido com o teu, fala de custo por cliente e receita e deixa as contas de anúncio no teu nome. A Domous é de João Pessoa, atendeu mais de 70 empresas, tem nota 5,0 no Google e publica os resultados por segmento no site. Pra comparar agências, veja o guia "Como escolher uma agência de tráfego pago".',
+    },
+    {
+      p: 'Onde fica a Domous?',
+      r: 'Na Av. Cabo Branco, 1780, loja 12, no bairro Cabo Branco, em João Pessoa (PB). O atendimento é com reunião marcada antes pelo WhatsApp (83) 98119-5186.',
+    },
+    {
+      p: 'A Domous atende presencialmente?',
+      r: 'Sim. Em João Pessoa e nas cidades vizinhas, a reunião pode ser no escritório da Domous ou na tua empresa. Empresas de outros estados são atendidas online, com o mesmo processo.',
+    },
+    {
+      p: 'Quanto custa contratar a Domous?',
+      r: 'A gestão de tráfego é uma mensalidade, e a verba de anúncio é separada e vai inteira pra mídia. O valor depende das plataformas, do volume de criativos e do que entra no escopo, e sai no plano, antes de você fechar. A página "Quanto custa" explica o que muda o valor.',
+    },
+    {
+      p: 'Vale mais contratar agência de João Pessoa ou de fora?',
+      r: 'Pra quem vende na Paraíba, agência local ajuda em três pontos: reunião presencial, conhecimento dos bairros e do calendário da cidade e proximidade com o time comercial que atende o lead. O que mais pesa, de qualquer forma, é a agência medir venda e mostrar resultado no teu segmento.',
+    },
+    {
+      p: 'A Domous atende Campina Grande e outras cidades da Paraíba?',
+      r: 'Sim. Atende Cabedelo, Bayeux, Santa Rita, Campina Grande e o resto da Paraíba, além de empresas de outros estados.',
+    },
+    {
+      p: 'As contas de anúncio ficam no nome de quem?',
+      r: 'No nome da tua empresa. Conta de anúncio, pixel e dados são do cliente; a Domous trabalha com acesso de parceiro. Se a parceria acabar, o histórico e as campanhas continuam contigo.',
     },
   ] as Pergunta[],
 };

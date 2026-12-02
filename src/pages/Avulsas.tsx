@@ -6,7 +6,8 @@ import { Perguntas, Resultados, Secoes, Topo } from "@/components/site/Blocos";
 import ContaRapida from "@/components/site/ContaRapida";
 import MonteMensagem from "@/components/site/MonteMensagem";
 import PainelExemplo from "@/components/site/PainelExemplo";
-import { guia, quantoCusta, resultadosPagina, sobre } from "@/data/paginas";
+import QuemCuida from "@/components/site/QuemCuida";
+import { guia, joaoPessoa, quantoCusta, resultadosPagina, sobre } from "@/data/paginas";
 import { site } from "@/data/site";
 
 export const QuantoCusta = () => (
@@ -78,5 +79,40 @@ export const Guia = () => (
     />
     <Secoes secoes={guia.secoes} />
     <MonteMensagem origem="guia-final" titulo="Quer fazer essas perguntas pra Domous?" />
+  </Layout>
+);
+
+export const JoaoPessoa = () => (
+  <Layout origem="joao-pessoa">
+    <Topo
+      trilha={[
+        { nome: "Início", href: "/" },
+        { nome: "Agência de tráfego pago em João Pessoa", href: "/agencia-de-trafego-pago-em-joao-pessoa/" },
+      ]}
+      h1={joaoPessoa.h1}
+      resposta={joaoPessoa.resposta}
+      origem="joao-pessoa"
+      waTexto="Oi! Sou de João Pessoa e quero entender como a Domous trabalha."
+    />
+    <Secoes secoes={joaoPessoa.secoes} />
+    <section className="pb-12 md:pb-16">
+      <div className="container mx-auto px-4 lg:px-8 max-w-3xl">
+        <div className="bg-card rounded-2xl border border-border p-6 md:p-8 shadow-card">
+          <p className="eyebrow mb-3">Google</p>
+          <h2 className="text-2xl md:text-3xl mb-3">Nota 5,0 no Perfil da Empresa no Google</h2>
+          <p className="text-muted-foreground leading-relaxed mb-5">
+            As avaliações são de clientes da Domous e ficam públicas no Google, com o endereço, o horário e o caminho até o escritório no Cabo Branco.
+          </p>
+          <a href={site.perfilGoogle} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">
+            Ver as avaliações no Google
+          </a>
+        </div>
+      </div>
+    </section>
+    <Resultados ids={joaoPessoa.resultados} titulo="Resultados por segmento" />
+    <QuemCuida />
+    <Clientes titulo="Algumas empresas que já passaram pela Domous" />
+    <Perguntas faq={joaoPessoa.faq} />
+    <MonteMensagem origem="joao-pessoa-final" />
   </Layout>
 );

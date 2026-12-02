@@ -7,7 +7,7 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "./pages/Index";
 import PaginaDetalhe from "./pages/PaginaDetalhe";
 import Indice from "./pages/Indices";
-import { Cases, Guia, QuantoCusta, Sobre } from "./pages/Avulsas";
+import { Cases, Guia, JoaoPessoa, QuantoCusta, Sobre } from "./pages/Avulsas";
 import { BlogIndice, PostPagina } from "./pages/Blog";
 import NewsIndice from "./pages/News";
 import LandingAnuncio from "./pages/LandingAnuncio";
@@ -42,6 +42,7 @@ export const Rotas = () => (
       <Route path="/segmentos/" element={<Indice tipo="segmentos" />} />
       <Route path="/segmentos/:slug/" element={<PaginaDetalhe tipo="segmentos" />} />
       <Route path="/quanto-custa/" element={<QuantoCusta />} />
+      <Route path="/agencia-de-trafego-pago-em-joao-pessoa/" element={<JoaoPessoa />} />
       <Route path="/raio-x-domous/" element={<RaioX />} />
       <Route path="/cases/" element={<Cases />} />
       <Route path="/sobre/" element={<Sobre />} />
