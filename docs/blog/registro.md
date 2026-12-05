@@ -121,3 +121,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-04 · guia · quanto custa anunciar no google · https://domous.com.br/blog/quanto-custa-anunciar-no-google/
 - 2026-12-04 · noticia · vendas de natal 2026 · https://domous.com.br/news/cnc-natal-2026-vendas-0-4-temporarios/ (edição extra; sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2026-12-05 · noticia · produção industrial outubro 2026 · https://domous.com.br/news/producao-industrial-outubro-2026-queda-0-2-bens-duraveis/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
+- 2026-12-05 · guia · contratar gestor de tráfego · https://domous.com.br/blog/contratar-gestor-de-trafego/
