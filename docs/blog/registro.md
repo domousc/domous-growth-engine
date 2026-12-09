@@ -133,3 +133,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-08 · guia · assessoria de marketing · https://domous.com.br/blog/assessoria-de-marketing/
 - 2026-12-08 · noticia · vendas do varejo outubro 2026 · https://domous.com.br/news/ibge-varejo-outubro-2026-moveis-veiculos-construcao-ticket-alto/ (edição extra; sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2026-12-09 · noticia · agentes patrocinados chatgpt · https://domous.com.br/news/chatgpt-agentes-patrocinados-brasil-sete-marcas/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
+- 2026-12-09 · guia · marketing para atacado · https://domous.com.br/blog/marketing-para-atacado/
