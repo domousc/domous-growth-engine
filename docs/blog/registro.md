@@ -154,3 +154,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-15 · opiniao · plano de marketing · https://domous.com.br/blog/plano-de-marketing-comeca-pela-meta-de-clientes/
 - 2026-12-15 · noticia · ata do copom dezembro 2026 · https://domous.com.br/news/ata-copom-dezembro-2026-dolar-5-70-plano-2027/ (edição da tarde; sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2026-12-16 · noticia · ai max google ads · https://domous.com.br/news/google-ads-ai-max-quatro-atualizacoes-sufixo-url-final/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
+- 2026-12-16 · guia · palavras-chave negativas google ads · https://domous.com.br/blog/palavras-chave-negativas-google-ads/
