@@ -14,6 +14,7 @@ import LandingAnuncio from "./pages/LandingAnuncio";
 import Autor from "./pages/Autor";
 import RaioX from "./pages/RaioX";
 import Comecar from "./pages/Comecar";
+import LojaVirtual from "./pages/LojaVirtual";
 import NotFound from "./pages/NotFound";
 import { rotaPorPath } from "./seo/rotas";
 
@@ -38,6 +39,7 @@ export const Rotas = () => (
     <Routes>
       <Route path="/" element={<Index />} />
       <Route path="/servicos/" element={<Indice tipo="servicos" />} />
+      <Route path="/servicos/criacao-de-loja-virtual/" element={<LojaVirtual />} />
       <Route path="/servicos/:slug/" element={<PaginaDetalhe tipo="servicos" />} />
       <Route path="/segmentos/" element={<Indice tipo="segmentos" />} />
       <Route path="/segmentos/:slug/" element={<PaginaDetalhe tipo="segmentos" />} />

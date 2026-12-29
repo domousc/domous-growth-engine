@@ -594,49 +594,98 @@ export const servicos: Pagina[] = [
 
   // ───────────────────────── E-commerce ─────────────────────────
   {
+    // Esta página tem layout próprio (src/pages/LojaVirtual.tsx). Os textos daqui
+    // alimentam a página, o schema, o llms.txt e o índice de serviços.
     slug: 'criacao-de-loja-virtual',
     nome: 'Criação de loja virtual',
     categoria: 'E-commerce',
-    titulo: 'Criação de loja virtual na Tray e na Shopify em João Pessoa | Domous',
-    h1: 'Criação de loja virtual na Tray e na Shopify',
+    titulo: 'Criação de loja virtual na Shopify e na Tray, pronta pra vender | Domous',
+    h1: 'Criação de loja virtual pronta pra vender no primeiro dia',
     descricao:
-      'Loja virtual pronta pra vender no primeiro dia: Tray ou Shopify, com ERP, marketplaces, checkout, frete e pagamento integrados e catálogo pronto pra anunciar.',
+      'A Domous cria a loja inteira na Shopify ou na Tray: vitrine, catálogo, checkout, frete, pagamento, integração com ERP e marketplaces, medição e campanha de lançamento.',
     resposta:
-      'A Domous cria lojas virtuais na Tray e na Shopify prontas pra vender no primeiro dia: produto bem cadastrado, frete calculando certo, checkout sem atrito, integração com ERP e marketplaces e catálogo pronto pro Google Shopping e pro Meta. A loja já nasce medida no GA4 e ligada ao tráfego pago.',
+      'A Domous cria lojas virtuais na Shopify e na Tray prontas pra vender no primeiro dia: vitrine pensada pro celular, catálogo cadastrado, checkout curto, frete calculando certo, integração com o sistema da empresa e com marketplaces, e catálogo aprovado pro Google Shopping e pro Meta. A loja já nasce medida no GA4 e sai pro ar com campanha de lançamento.',
     waTexto: 'Oi! Quero criar minha loja virtual.',
     paraQuem: [
-      'Varejo físico que quer começar a vender online',
+      'Varejo físico que quer vender online sem depender só do vendedor',
       'Marcas que vendem só por Instagram e WhatsApp',
       'Lojas em plataforma que não integra com o sistema da empresa',
     ],
     sinais: [
-      'O cliente pergunta preço e frete no direct todo dia',
+      'O cliente pergunta preço, frete e se tem em estoque no direct todo dia',
       'O estoque da loja física não conversa com o online',
-      'A loja atual é lenta ou o checkout tem passos demais',
+      'A loja atual é lenta ou o checkout tem passo demais',
     ],
     secoes: [
       {
-        titulo: 'O que entra',
-        paragrafos: [],
+        titulo: 'Plataforma e estrutura',
+        paragrafos: ['A escolha entre Shopify e Tray sai do seu catálogo, do sistema que a empresa usa e dos canais onde você vende. A loja, o domínio e as contas ficam no nome da sua empresa.'],
         itens: [
-          'Escolha da plataforma (Tray ou Shopify) pelo catálogo, sistema e canais de venda',
-          'Layout pensado pro celular e na identidade da marca',
-          'Cadastro e organização do catálogo',
-          'Integração com ERP, meios de pagamento, frete e marketplaces',
-          'Catálogo pronto pro Google Merchant Center e pro Meta',
-          'GA4, pixels e API de Conversões configurados',
+          'Indicação da plataforma e do plano, com o motivo por escrito',
+          'Domínio, e-mails de pedido e dados da empresa configurados',
+          'Páginas de troca e devolução, privacidade, prazo de entrega e contato',
+          'Aviso de cookies e textos legais',
+        ],
+      },
+      {
+        titulo: 'Vitrine',
+        paragrafos: ['A maior parte das visitas chega pelo celular, vinda de anúncio. A vitrine é desenhada pra essa tela primeiro, na identidade da sua marca.'],
+        itens: [
+          'Página inicial, coleções e busca',
+          'Página de produto com foto, variação, medidas, parcelamento e frete na própria página',
+          'Banners de campanha e de data sazonal',
+          'Velocidade conferida no celular antes de abrir',
+        ],
+      },
+      {
+        titulo: 'Catálogo',
+        paragrafos: ['Produto bem cadastrado vende sozinho e ainda alimenta o Google Shopping. A Domous cadastra e organiza; você manda foto, preço e informação.'],
+        itens: [
+          'Cadastro dos produtos com título e descrição que respondem a dúvida de quem compra',
+          'Categorias, coleções e filtros',
+          'Kits e combos pra subir o ticket médio',
+          'Variações de cor, tamanho e modelo',
+        ],
+      },
+      {
+        titulo: 'Checkout, pagamento e frete',
+        paragrafos: ['É aqui que a venda se perde. Antes de abrir a loja, a gente faz compra de verdade em cada forma de pagamento e confere o frete em CEPs diferentes.'],
+        itens: [
+          'Pix, cartão parcelado e boleto',
+          'Frete por transportadora e Correios, retirada na loja e regra de frete grátis',
+          'Checkout curto, sem campo sobrando',
+          'Mensagem de carrinho abandonado',
+        ],
+      },
+      {
+        titulo: 'Integrações',
+        paragrafos: ['Quando a empresa já tem sistema, ele continua mandando em estoque e preço, e o pedido pago volta pra ele. A integração é conferida no escopo, antes de fechar.'],
+        itens: [
+          'ERP: estoque, preço, pedido e nota fiscal',
+          'Marketplaces ligados ao mesmo estoque',
+          'Meios de pagamento e antifraude',
+          'Aplicativos de frete e de avaliação de produto',
+        ],
+      },
+      {
+        titulo: 'Medição e lançamento',
+        paragrafos: ['A loja abre com cada venda ligada ao anúncio que trouxe o cliente, e com campanha rodando no dia do lançamento.'],
+        itens: [
+          'GA4, pixel do Meta e API de Conversões conferidos pedido a pedido',
+          'Catálogo aprovado no Google Merchant Center e no Meta',
+          'Domous Dash com a tela de vendas: loja x anúncio e funil de compra',
           'Plano de lançamento com tráfego pago',
         ],
       },
     ],
     etapas: [
-      { titulo: 'Escopo', texto: 'Plataforma, integrações, catálogo e prazo definidos.' },
-      { titulo: 'Construção', texto: 'Layout, cadastro e integrações.' },
-      { titulo: 'Teste', texto: 'Compra de teste, frete, pagamento e rastreamento.' },
-      { titulo: 'Lançamento', texto: 'Loja no ar com campanha de lançamento.' },
+      { titulo: 'Escopo', texto: 'Plataforma, integrações, tamanho do catálogo e prazo definidos por escrito, antes de começar.' },
+      { titulo: 'Construção', texto: 'Vitrine, cadastro dos produtos e integrações, com você aprovando cada parte.' },
+      { titulo: 'Teste', texto: 'Compra de verdade em cada forma de pagamento, frete em vários CEPs e conferência do rastreamento.' },
+      { titulo: 'Lançamento', texto: 'Loja no ar com campanha rodando e o painel mostrando as primeiras vendas.' },
     ],
     metricas: ['Taxa de conversão', 'Ticket médio', 'Abandono de carrinho', 'Retorno por canal'],
-    ferramentas: ['Tray', 'Shopify', 'Google Merchant Center', 'Catálogo do Meta', 'GA4', 'ERPs e marketplaces'],
+    ferramentas: ['Shopify', 'Tray', 'Google Merchant Center', 'Catálogo do Meta', 'GA4', 'API de Conversões', 'ERPs e marketplaces'],
     resultados: ['ecommerce-de-brinquedos', 'loja-de-moda'],
     faq: [
       {
@@ -644,12 +693,40 @@ export const servicos: Pagina[] = [
         r: 'A Tray é forte em integração com ERPs, marketplaces e meios de pagamento brasileiros. A Shopify tem mais aplicativos e liberdade de layout. A Domous trabalha com as duas e indica a plataforma depois de ver o catálogo, o sistema que a empresa usa e os canais de venda.',
       },
       {
+        p: 'Quanto custa criar uma loja virtual?',
+        r: 'O valor é fechado por escopo: quantidade de produtos, integrações e layout. Monte o escopo nesta página e receba o orçamento no WhatsApp, ou veja como a Domous cobra na página "Quanto custa".',
+      },
+      {
+        p: 'Em quanto tempo a loja fica pronta?',
+        r: 'Depende do tamanho do catálogo e das integrações. O prazo é fechado por escrito no escopo, antes de começar, e cada etapa tem data.',
+      },
+      {
+        p: 'Já tenho uma loja. Dá pra migrar?',
+        r: 'Dá. A migração entra no escopo: os produtos vão pra loja nova e os endereços antigos são redirecionados, pra não perder o que o Google já indexou.',
+      },
+      {
+        p: 'A loja integra com o meu ERP?',
+        r: 'Na maioria dos casos, sim. Tray e Shopify têm integração com os ERPs mais usados no Brasil, e a Domous confere o seu no escopo, antes de fechar. Quando integra, estoque e preço saem do sistema e o pedido pago volta pra ele.',
+      },
+      {
         p: 'A loja virtual já sai integrada com marketplace?',
         r: 'Sai sim, quando faz parte do projeto. A integração com marketplace, ERP, checkout e frete é definida no escopo antes de começar.',
       },
       {
-        p: 'Quanto custa criar uma loja virtual?',
-        r: 'O valor é fechado por escopo: quantidade de produtos, integrações e layout. Veja como a Domous cobra na página "Quanto custa".',
+        p: 'A loja e as contas ficam no nome de quem?',
+        r: 'No nome da sua empresa. Loja, domínio, conta de anúncio, pixel e dados são do cliente; a Domous trabalha com acesso de parceiro. Se a parceria acabar, tudo continua com você.',
+      },
+      {
+        p: 'Quem cadastra os produtos?',
+        r: 'A Domous cadastra e organiza o catálogo dentro do projeto. Você manda as fotos, os preços e as informações de cada produto, e a quantidade é combinada no escopo.',
+      },
+      {
+        p: 'Vale a pena ter loja virtual se eu já vendo bem pelo WhatsApp?',
+        r: 'A loja tira do WhatsApp as perguntas de preço, frete e estoque, e o vendedor fica com quem precisa de atendimento. Ela também libera o Google Shopping e o anúncio de catálogo no Meta, que só funcionam com loja.',
+      },
+      {
+        p: 'O que acontece depois que a loja vai pro ar?',
+        r: 'A loja é sua e funciona sem a Domous. Quem quer continuar crescendo segue com a assessoria de e-commerce e a gestão de tráfego pago: produto novo, banner, data sazonal, Google Shopping e catálogo no Meta.',
       },
     ],
     relacionados: ['ecommerce', 'google-ads', 'meta-ads'],
