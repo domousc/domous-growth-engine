@@ -196,3 +196,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-29 · guia · rastrear vendas whatsapp · https://domous.com.br/blog/como-rastrear-vendas-do-whatsapp/
 - 2026-12-29 · noticia · taxa de desemprego novembro 2026 · https://domous.com.br/news/desemprego-5-por-cento-novembro-2026-renda-recorde/ (edição da tarde; sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2026-12-30 · noticia · igp-m dezembro 2026 · https://domous.com.br/news/igp-m-fecha-2026-6-73-reajuste-aluguel-comercial-2027/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
+- 2026-12-30 · guia · marketing para academia · https://domous.com.br/blog/marketing-para-academia/
