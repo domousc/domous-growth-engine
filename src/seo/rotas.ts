@@ -48,7 +48,7 @@ const organizacao = {
     { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "08:00", closes: "13:00" },
   ],
   areaServed: site.areaAtendida.map((nome) =>
-    nome === "Brasil" ? { "@type": "Country", name: nome } : nome === "Paraíba" ? { "@type": "State", name: nome } : { "@type": "City", name: nome },
+    nome === "Brasil" ? { "@type": "Country", name: nome } : nome === "Paraíba" ? { "@type": "State", name: nome } : nome === "Nordeste" ? { "@type": "AdministrativeArea", name: "Região Nordeste do Brasil" } : { "@type": "City", name: nome },
   ),
   founder: { "@id": KAIRO_ID },
   hasOfferCatalog: {
@@ -105,7 +105,7 @@ const kairoLd = {
   name: "Kairo Lucas",
   url: `${site.url}/sobre/kairo-lucas/`,
   jobTitle: "Fundador e CEO",
-  description: "Fundador e CEO da Domous, agência de tráfego pago e growth de João Pessoa.",
+  description: "Fundador e CEO da Domous, agência de marketing e tráfego pago de João Pessoa.",
   knowsAbout: ["Tráfego pago", "Meta Ads", "Google Ads", "E-commerce", "Funil de vendas", "Processo comercial", "Automação com inteligência artificial"],
   nationality: { "@type": "Country", name: "Brasil" },
   worksFor: { "@id": ORG_ID },

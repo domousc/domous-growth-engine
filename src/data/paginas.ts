@@ -2,12 +2,12 @@
 import type { Pergunta, Secao } from './servicos';
 
 export const home = {
-  titulo: 'Domous | Agência de tráfego pago e growth em João Pessoa',
+  titulo: 'Domous | Agência de Marketing e Tráfego Pago em João Pessoa',
   descricao:
-    'A Domous é uma agência de tráfego pago e growth de João Pessoa pra empresas que querem saber quanto o marketing vende. Meta Ads, Google Ads, processo comercial, CRM com IA no WhatsApp e painel de investimento x receita.',
+    'Agência de marketing e tráfego pago em João Pessoa, atendendo empresas da Paraíba e do Nordeste. Meta Ads, Google Ads, CRM com IA no WhatsApp e venda medida.',
   h1: 'Tua empresa cresceu. Agora o marketing precisa mostrar quanto vende.',
   resposta:
-    'A Domous é uma agência de tráfego pago e crescimento de João Pessoa, na Paraíba. A gente cuida do anúncio no Meta Ads e no Google Ads e também do que vem depois dele: oferta, atendimento no WhatsApp, processo comercial e medição até a venda. Já são mais de 70 empresas atendidas e mais de R$ 50 milhões em vendas geradas pros clientes.',
+    'A Domous é uma agência de marketing e tráfego pago de João Pessoa, na Paraíba, que atende empresas de todo o Nordeste. A gente cuida do anúncio no Meta Ads e no Google Ads e também do que vem depois dele: oferta, atendimento no WhatsApp, processo comercial e medição até a venda. Já são mais de 70 empresas atendidas e mais de R$ 50 milhões em vendas geradas pros clientes.',
   // Frases que o dono de empresa fala. A resposta mostra o que a Domous faz com cada uma.
   dores: [
     {
@@ -182,7 +182,7 @@ export const quantoCusta = {
 };
 
 export const sobre = {
-  titulo: 'Sobre a Domous | Agência de tráfego pago e growth de João Pessoa',
+  titulo: 'Sobre a Domous | Agência de marketing e tráfego pago de João Pessoa',
   descricao:
     'A Domous é uma consultoria de growth e agência de tráfego pago de João Pessoa, fundada por Kairo Lucas. +70 empresas atendidas e +R$ 50 milhões em vendas geradas.',
   h1: 'Sobre a Domous',
@@ -304,12 +304,12 @@ export const resultadosPagina = {
 };
 
 export const autor = {
-  titulo: 'Kairo Lucas, fundador e CEO da Domous | Tráfego pago e growth em João Pessoa',
+  titulo: 'Kairo Lucas, fundador e CEO da Domous | Marketing e tráfego pago em João Pessoa',
   descricao:
-    'Kairo Lucas é fundador e CEO da Domous, agência de tráfego pago e growth de João Pessoa. Trabalha com Meta Ads, Google Ads, e-commerce, processo comercial e automação com IA.',
+    'Kairo Lucas é fundador e CEO da Domous, agência de marketing e tráfego pago de João Pessoa. Trabalha com Meta Ads, Google Ads, e-commerce, processo comercial e automação com IA.',
   h1: 'Kairo Lucas',
   resposta:
-    'Kairo Lucas é fundador e CEO da Domous, agência de tráfego pago e crescimento de João Pessoa, na Paraíba. Trabalha direto na operação: estratégia e gestão de tráfego no Meta Ads e no Google Ads, e-commerce, funis, processo comercial e automações com inteligência artificial. Assina os artigos do blog da Domous.',
+    'Kairo Lucas é fundador e CEO da Domous, agência de marketing e tráfego pago de João Pessoa, na Paraíba. Trabalha direto na operação: estratégia e gestão de tráfego no Meta Ads e no Google Ads, e-commerce, funis, processo comercial e automações com inteligência artificial. Assina os artigos do blog da Domous.',
   secoes: [
     {
       titulo: 'O que faz na Domous',
@@ -396,10 +396,10 @@ export const raioX = {
 export const joaoPessoa = {
   titulo: 'Agência de tráfego pago em João Pessoa | Domous',
   descricao:
-    'A Domous é uma agência de tráfego pago e growth com sede no Cabo Branco, em João Pessoa. Meta Ads, Google Ads e TikTok Ads ligados à venda, com reunião presencial na cidade.',
+    'A Domous é uma agência de marketing e tráfego pago com sede no Cabo Branco, em João Pessoa. Meta Ads, Google Ads e TikTok Ads ligados à venda, com reunião presencial na cidade.',
   h1: 'Agência de tráfego pago em João Pessoa',
   resposta:
-    'A Domous é uma agência de tráfego pago e growth com sede na Av. Cabo Branco, em João Pessoa (PB). Cuida das campanhas no Meta Ads, no Google Ads e no TikTok Ads e do que vem depois do anúncio: atendimento no WhatsApp, processo comercial e medição até a venda. São mais de 70 empresas atendidas e mais de R$ 50 milhões em vendas geradas pros clientes, com nota 5,0 no Google.',
+    'A Domous é uma agência de marketing e tráfego pago com sede na Av. Cabo Branco, em João Pessoa (PB). Cuida das campanhas no Meta Ads, no Google Ads e no TikTok Ads e do que vem depois do anúncio: atendimento no WhatsApp, processo comercial e medição até a venda. São mais de 70 empresas atendidas e mais de R$ 50 milhões em vendas geradas pros clientes, com nota 5,0 no Google.',
   secoes: [
     {
       titulo: 'O que a Domous faz por empresas de João Pessoa',

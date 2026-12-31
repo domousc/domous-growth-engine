@@ -11,7 +11,7 @@ const Rodape = () => (
         <div>
           <img src={logoBranco} alt="Domous Business Performance" className="h-9 mb-5" width={188} height={36} loading="lazy" />
           <p className="text-dark-muted text-sm leading-relaxed mb-5">
-            Agência de tráfego pago e growth em João Pessoa, PB. Anúncio, página, atendimento no WhatsApp e medição até a venda.
+            Agência de marketing e tráfego pago em João Pessoa, PB, atendendo a Paraíba e o Nordeste. Anúncio, página, atendimento no WhatsApp e medição até a venda.
           </p>
           <ul className="space-y-2 text-sm">
             <li className="flex items-start gap-2">
