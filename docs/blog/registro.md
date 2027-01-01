@@ -202,3 +202,4 @@ Uma linha por post publicado (ou por erro da rotina). Mais recente embaixo.
 - 2026-12-31 · opiniao · agência de marketing ou equipe interna · https://domous.com.br/blog/agencia-ou-equipe-interna-de-marketing/
 - 2026-12-31 · noticia · google ads conta pausada certificação · https://domous.com.br/news/google-ads-pausa-contas-sem-certificacao-janeiro-2027/ (edição da tarde; sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
 - 2027-01-01 · noticia · intenção de compra 2027 · https://domous.com.br/news/locomotiva-planos-de-compra-2027-moveis-celular-63-por-cento/ (sem foto: a rotina agendada só pode alterar src/content/posts/ e docs/blog/registro.md, então a capa em public/img/news/ não foi gerada)
+- 2027-01-01 · guia · marketing para loteamento · https://domous.com.br/blog/marketing-para-loteamento/
